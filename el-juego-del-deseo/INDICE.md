@@ -13,3 +13,4 @@ Ruta del proyecto: C:\Users\AGUSTIN\Desktop\Ebook new juego del deseo (2026-11-2
 - plan-lanzamiento-app-sinlimites.md — plan de la app: prueba piloto en AR, después EE. UU./Alemania, precios, código SINLIMITES y regla de no tocar la página
 - app-traducida-en-de.md — app traducida a inglés (The Desire Games) y alemán (Das Spiel der Lust): carpetas, script que las genera y pendientes
 - tiendas-eeuu-alemania.md — tiendas Shopify reales (thedesiregame / dasspielderlust), Chrome 9446, precios 26,90 y estado de la prueba piloto (EE. UU. hecha en copia del tema)
+- boceto-landing-pais.md — boceto de landing nueva EN/DE (página que "se calienta" por niveles, demo de carta): archivos, script y pendientes
