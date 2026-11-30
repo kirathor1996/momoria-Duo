@@ -1,0 +1,7 @@
+# Tiendas Shopify por país y precio de la app (2026-11-30)
+
+- Cuenta Shopify del Chrome 9446 (usuario "Sofia Thomson") tiene: k01cpa-0y (prueba), kenb3i-k1 (ARGENTINA real, ARS), 6ikji3-pd (Brasil "O Jogo do Desejo", EUR), crd2fy-zp (Francia, EUR), yrxtrt-eb (Italia, EUR), tpx5bu-4w (Colombia, moneda USD pero el juego dice 59990), 1qpubp-jr (México, USD), qe3w81-sy (España, EUR), d2fje1-kg (EE. UU. = thedesiregame), dwitds-74 (Polonia "Gra Pożądania", PLN). Alemania na1byx-1n también responde. NO hay tienda de Rumania ni de LATAM.
+- Precio del juego (Edición completa): AR $19.990 · US 19.99 · DE/BR/FR/IT/ESP 19,90 € · MX US$19,90 · CO 59.990 · PL 79 zł.
+- REGLA del usuario: precio de la app = precio del juego de ese país + 35 %, redondeado PARA ARRIBA a la terminación de la tienda; así se usa el cupón del 10 %. NO se tocan los libros.
+- Aplicado en las 11 landings de prueba como texto (settings precio_txt/tachado_txt/final_txt, dict PRECIOS en a_shopify.py): AR $26.990/$39.990, US $26.99/$35.99, EUR 26,90/35,90, MX y LATAM US$26,90, CO $80.990/$119.990, RO 26,90 € (supuesto). El producto real de EE. UU. sigue en 26.90 (falta pasarlo a 26.99 si se confirma).
+- Consulta de precios guardada en %TEMP%\cdpjdd\precios_tiendas_2026-11-30.json. TRAMPA: gql2.mjs pierde la salida si se redirige a archivo; llamarlo desde Python subprocess. Los ids de pestaña del Chrome 9446 cambian: listar con /json antes.
