@@ -8,3 +8,10 @@
 
 - (2026-11-28) Versión en ESPAÑOL para que el usuario lea el boceto: boceto-espanol.html (marca El Juego del Deseo · SIN LÍMITES, código SINLIMITES, precios en € copiados de DE como referencia). Capturas de la app ES sacadas con $TEMP/apptr/shot.mjs (Chrome headless 9444). Vistas: vista-espanol-celular/compu.jpg.
 - (2026-11-28) El usuario pidió SACAR la comparación 'el libro vs. la app' del boceto (las 3 versiones). No volver a ponerla.
+
+## Prueba piloto en tienda de prueba k01cpa-0y (2026-11-30)
+- El usuario pidió probar la landing primero en la tienda de prueba "El Juego del Deseo" (k01cpa-0y, sin dominio, con contraseña) y, si sale bien, pasarla a las tiendas reales EE. UU./Alemania como PÁGINA APARTE (no en la Home).
+- Hecha la versión ALEMANA: página /pages/grenzenlos (Page 168750317741, plantilla page.jdd-landing) en el tema MAIN 158311317677. Archivos nuevos solamente: sections/jdd-landing.liquid, layout/jdd-landing.liquid (propio, con content_for_header para el pixel), templates/page.jdd-landing.json, assets/jdd-lp-*.
+- Se generan con scripts\boceto_pais\a_shopify.py de|en (salida en "boceto paginas pais\shopify-de|en") y se suben con scripts\boceto_pais\subir_landing.py <store> <tab> <themeGid> <carpeta> (usa gql2.mjs de %TEMP%\cdpjdd, Chrome 9446).
+- Sin reseñas (el usuario pidió sacarlas) y sin "llega por mail". Precios desde Shopify; botones → /cart/<variante>:1?discount=<código>.
+- Para verla con contraseña: abrir el editor de temas con previewPath=/pages/grenzenlos; capturas con lpshot.mjs sobre el HTML del iframe (sacando los scripts de Shopify, que redirigen).
