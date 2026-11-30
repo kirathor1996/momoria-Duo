@@ -15,3 +15,4 @@
 - Se generan con scripts\boceto_pais\a_shopify.py de|en (salida en "boceto paginas pais\shopify-de|en") y se suben con scripts\boceto_pais\subir_landing.py <store> <tab> <themeGid> <carpeta> (usa gql2.mjs de %TEMP%\cdpjdd, Chrome 9446).
 - Sin reseñas (el usuario pidió sacarlas) y sin "llega por mail". Precios desde Shopify; botones → /cart/<variante>:1?discount=<código>.
 - Para verla con contraseña: abrir el editor de temas con previewPath=/pages/grenzenlos; capturas con lpshot.mjs sobre el HTML del iframe (sacando los scripts de Shopify, que redirigen).
+- (2026-11-30) También versión ESPAÑOL para que el usuario la lea: /pages/sin-limites (Page 168750579885, plantilla page.jdd-landing-es, sección jdd-landing-es). Apunta al producto ALEMÁN (no hay producto ES en la tienda de prueba) con código SINLIMITES, que ahí no existe: es solo para leer. a_shopify.py es|de|en (de sin sufijo; es/en con -<lang>).
