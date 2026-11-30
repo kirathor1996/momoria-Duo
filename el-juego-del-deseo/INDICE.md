@@ -14,3 +14,4 @@ Ruta del proyecto: C:\Users\AGUSTIN\Desktop\Ebook new juego del deseo (2026-11-2
 - app-traducida-en-de.md — app traducida a inglés (The Desire Games) y alemán (Das Spiel der Lust): carpetas, script que las genera y pendientes
 - tiendas-eeuu-alemania.md — tiendas Shopify reales (thedesiregame / dasspielderlust), Chrome 9446, precios 26,90 y estado de la prueba piloto (EE. UU. hecha en copia del tema)
 - boceto-landing-pais.md — boceto de landing nueva EN/DE (página que "se calienta" por niveles, demo de carta): archivos, script y pendientes
+- apps-netlify-por-pais.md — las 11 apps publicadas en Netlify (links, marcas por país) y que NO piden código ni tienen botón de pánico
