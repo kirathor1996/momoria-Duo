@@ -1,5 +1,7 @@
 # Landing en inglés del pack estoico (2026-11-23)
 
+- ESTADO (2026-11-26): la tienda donde estaba pasó a vender MAPLISH (maplish.impultienda.ar, ver general/marca-maplish.md); thestoicpath.impultienda.ar ya no abre y el bono estoico se eliminó. Lo de abajo sirve como referencia y archivos. La campaña estoica apuntaba a esa URL y no hay registro de que se haya pausado.
+
 - CORRECCIÓN del pedido: el usuario quiere el FORMATO de la página de referencia es.mentisclassics.com (validada por otro), con texto propio en inglés, y cargarla en Impultienda. NO el formato de Cartas Mágicas (ese fue un malentendido; versión vieja en _trabajo_pack_estoico/landing/, ya no se usa).
 - Versión actual: _trabajo_pack_estoico/landing2/. pagina.html (plantilla: fondo oscuro/dorado, cinta de texto que se mueve, hero con abanico de 6 tapas, barra de 4 ítems, "Sound familiar?" 6 tarjetas, banda tachado/ahora, 6 libros N° 01-06 con color propio, bono Stoic Journal, "What's inside" 6 ítems, caja de oferta con {{original_price}}/{{savings}}/{{price}}, FAQ, cierre, pie + legales de landing/legal-en.html). armar.py → preview.html; `armar.py subir` usa urls.json (URLs de Recursos) y SUPPORT_EMAIL de env. Tapas tipo tarjeta clara: armar_tarjetas.py → img/card-1..7.webp. Referencia guardada en _trabajo_pack_estoico/referencia/.
 - Pedidos del usuario: sin garantía (no va en ningún lado; reembolso = venta final salvo cobro doble/archivo no llegó/dañado), "menos es más", siempre mostrar los 6 libros.

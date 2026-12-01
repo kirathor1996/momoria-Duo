@@ -5,7 +5,7 @@ Ruta del proyecto: C:\Users\AGUSTIN\Desktop\Caras navideñas
 ## Notas
 - objetivo-testeo.md — plan de testeo, cobros y precios (estado actual: 1 tienda Multidivisa, US$ 19,90, Mercado Pago AR + Impul Pay exterior)
 - navegador-playwright.md — cómo controlar Chrome con Playwright (Impultienda, Meta, Mercado Pago)
-- tienda-ingles.md — 2.ª tienda Letters from Santa (EE.UU./UK/CA/AU): productos, PDFs en inglés, página, cobro (el 23/11 pasó a ser The Stoic Path, ver libros-digitales)
+- tienda-ingles.md — ex tienda Letters from Santa (cerrada, hoy MAPLISH): PDFs en inglés, fuentes de la página y trampas
 - ffmpeg.md — FFmpeg instalado para editar videos (ruta y aviso del PATH)
 - videos-ugc.md — videos UGC para anuncios: referencias, generador armar_ugc.py, estado
 - creativos-imagenes.md — creativos estáticos (imagen 1..16; tanda 2 = ugly ads), generador armar.py, decisiones

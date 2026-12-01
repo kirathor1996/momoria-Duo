@@ -1,15 +1,15 @@
-# Idea de producto: app de cartas "sin límites" (2026-11-19)
+# App de cartas "Sin Límites": producto, web app y acceso
 
-- El usuario quiere sacar un producto nuevo: una app de cartas como la que ya tienen, pero mucho más explícita y "sin límites", con prendas.
-- Lo que se recomendó: que sea una web app (PWA) con link y QR, no una app de App Store o Google Play, porque las tiendas rechazan las apps con contenido sexual explícito. El cobro tiene que ir por Shopify o el checkout que ya usan, no por las tiendas de apps. En los anuncios de Meta, la app se muestra censurada, con el mismo formato de la carta tachada.
-- Funciones que se propusieron: niveles, ruleta, prendas y castigos, una palabra de seguridad con filtro de límites para cada pareja, temporizador, modo "a ciegas", reto 30 noches, packs extra y una versión de regalo.
-- Estado: ver abajo (primera versión ya armada).
-- 2026-11-19: se armó la primera versión, una web app (PWA) sin dependencias. Está en la carpeta "app el juego del deseo" (index.html, styles.css, app.js y cards.js con todo el contenido, más sw.js y el manifest). Usa los colores de la marca: negro, bordó y dorado. Tiene +18, PIN, botón de pánico, termómetro de 5 niveles, prendas y castigos, doble o nada con comodines, temporizador, modo a ciegas, rol de quién manda, 7 mazos, ruleta y dados, fantasías en secreto, cartas propias y límites con palabra de seguridad. Todo se guarda en el celular (localStorage). TRAMPA: no usar la clase .back para el dorso de la carta, porque choca con el botón "volver".
-- Falta: publicarla con https (el acceso ya se resolvió con códigos, ver abajo y acceso-app-link-general.md).
+- (2026-11-19) Producto nuevo: una app de cartas como la que ya tienen, pero mucho más explícita y "sin límites", con prendas.
+- Lo recomendado: web app (PWA) con link y QR, no App Store ni Google Play (rechazan contenido sexual explícito). Cobro por Shopify o el checkout que ya usan. En anuncios de Meta, la app se muestra censurada, con el formato de la carta tachada.
 
-- 2026-11-19: adaptada a celular chico (320-412 px): la pantalla de juego entra sin scroll desde 360x640; en pantallas bajas los 4 botones van en una fila. Pruebas: 0 desbordes laterales en todas las pantallas.
+## Web app
+- Carpeta "app el juego del deseo" (index.html, styles.css, app.js, cards.js con todo el contenido, sw.js y manifest), sin dependencias. Colores negro, bordó y dorado. Tiene +18, PIN, botón de pánico, termómetro de 5 niveles, prendas y castigos, doble o nada con comodines, temporizador, modo a ciegas, rol de quién manda, 7 mazos, ruleta y dados, fantasías en secreto, cartas propias y límites con palabra de seguridad. Todo en localStorage. TRAMPA: no usar la clase .back para el dorso de la carta (choca con el botón "volver").
+- Adaptada a celular chico (320-412 px): la pantalla de juego entra sin scroll desde 360x640; en pantallas bajas los 4 botones van en una fila.
+- (2026-11-20) Logo oficial (Escritorio\Logo JDD, logo_v2_borgona.png) vectorizado: app/logo.svg = versión oro; en CSS va como máscara (--logo) en .logo-amp, .amp-wm, .back-amp, .card-logo; icon.svg también. OJO: al cambiar proporciones con regex no tocar el aspect-ratio:5/7.2 de .card-wrap.
+- Publicada en Netlify, una por país (ver apps-netlify-por-pais.md). OJO: esas versiones no piden código ni tienen botón de pánico.
 
-- 2026-11-20: el logo de la app es el oficial de la carpeta Escritorio\Logo JDD (logo_v2_borgona.png), vectorizado. app/logo.svg = version oro. En CSS va como mascara (--logo) en .logo-amp, .amp-wm, .back-amp, .card-logo; icon.svg tambien. OJO: al cambiar proporciones con regex no tocar el aspect-ratio:5/7.2 de .card-wrap.
-
-
-- 2026-11-20: acceso con código único (opción A elegida por el usuario). 5000 códigos DESEO-XXXX-XXXX en 'codigos app juego del deseo (NO SUBIR)'; la app guarda solo huellas cyrb53 en codes.js; link directo ?c=CODIGO activa solo. Generador: scripts/generar_codigos.mjs (conserva los viejos). Hosting elegido: Cloudflare Pages + subdominio propio (falta cuenta y dominio). Después el usuario eligió un único link general para todas las plataformas (ver acceso-app-link-general.md).
+## Acceso por código (2026-11-20)
+- 5000 códigos DESEO-XXXX-XXXX en "codigos app juego del deseo (NO SUBIR)"; la app guarda solo huellas cyrb53 en codes.js; el link ?c=CODIGO activa solo. Generador: scripts/generar_codigos.mjs (conserva los viejos).
+- El usuario vende en varias plataformas y eligió un único link general para todas (https://TU-DOMINIO/?c=<codigo general>). El código está en "codigos app juego del deseo (NO SUBIR)\LINK-GENERAL.txt" (no copiarlo acá). Es una huella más de codes.js (5001 en total); los códigos individuales siguen andando.
+- Si se filtra: generar otro y borrar la huella vieja de codes.js (los celulares activados con el viejo quedan afuera).
