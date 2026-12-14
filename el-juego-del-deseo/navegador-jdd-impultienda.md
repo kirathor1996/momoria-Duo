@@ -1,6 +1,7 @@
-# Navegador para Impultienda de El Juego del Deseo (2026-12-14)
+# Impultienda de El Juego del Deseo (2026-12-14)
 
-- El usuario tiene una cuenta de Impultienda de El Juego del Deseo (distinta de la de Maplish, que está en el Chrome 9445 con la cuenta "squishyclubbox" y solo la tienda maplish).
-- Para trabajarla: Chrome perfil Duo\herramientas\chrome-jdd, puerto 9446 (`chrome.exe --remote-debugging-port=9446 --user-data-dir=C:\Users\AGUSTIN\AppData\Roaming\Duo\herramientas\chrome-jdd`). El 14-12 se le pidió al usuario iniciar sesión ahí con Google (kirathor) + Impultienda; la sesión queda guardada en ese perfil.
-- TRAMPA: el Chrome normal del usuario (perfil "agustin" = Profile 2, kirathor) NO se puede controlar por CDP (Chrome 136+ bloquea el puerto de depuración en el User Data por defecto).
-- Pedido en curso (14-12): crear páginas NUEVAS para Bulgaria y Eslovenia "tal cual las demás" en ese Impultienda, SIN modificar las existentes. Bulgaria usa euro desde 2026.
+- Cuenta Impultienda de JDD (plan Unlimited) = la sesión del Chrome chrome-jdd, puerto 9446 (`--user-data-dir=C:\Users\AGUSTIN\AppData\Roaming\Duo\herramientas\chrome-jdd`). El usuario inició sesión ahí el 14-12; queda guardada. El Chrome 9445 es OTRA cuenta (Maplish). El Chrome normal (perfil kirathor) no se puede controlar por CDP (Chrome 136+).
+- 11 tiendas (una por país/idioma): LATAM eljuegodeldeseo (www.eljuegodeldeseolatam.com), "Sin Límites" eljuegodeldeseo-sinlimites (sinlimites.eljuegodeldeseolatam.com), Italia eljuegodeldeseo-sinlimites-it (senzalimiti.ilgiocodeldesiderio.it), thedesiregame, kemprathana (nolimits.thedesiregame.com), ojogododesejo, avagyjateka (HU), paixnidiepithymias (GR), futarinogame (JP), mishakhatshuka (IL), yuwangyouxi (TW).
+- Impultienda tiene "Clonar a otros países" (/dashboard/markets/duplicar-tienda; función duplicate-store, acciones preview/copy/localize_*): copia y traduce la tienda, PDFs incluidos, y gasta tokens de la cuenta. La de Italia se hizo así el 11-12 desde la tienda "Sin Límites" (2d90602a): 13 ebooks, 8 upsells post-compra, precio principal 22,99 €/45,99 €. Tabla store_clones guarda cada clon.
+- API: Supabase en sb.impultienda.ar con el access_token de localStorage (sb-aekpgsbqjzqntlbucbts-auth-token). Scripts CDP en %TEMP%\jdd_imp (cdp.mjs).
+- Pedido 14-12: tiendas nuevas Bulgaria (bg, EUR) y Eslovenia (sl, EUR) igual que Italia, sin tocar las existentes. Esperando OK del usuario para gastar tokens.
