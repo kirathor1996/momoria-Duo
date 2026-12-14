@@ -14,3 +14,4 @@ Ruta del proyecto: C:\Users\AGUSTIN\Desktop\Ebook new juego del deseo (2026-11-2
 - apps-netlify-por-pais.md — las 11 apps publicadas en Netlify (links, marcas por país) y que NO piden código ni tienen botón de pánico
 - tiendas-por-pais-y-precio-app.md — las 10 tiendas Shopify por país (handles, moneda, precio del juego) y la regla juego +35 % para la app
 - navegador-jdd-impultienda.md — Impultienda de JDD: Chrome chrome-jdd 9446, las 11 tiendas, función "Clonar a otros países" (cómo se hizo Italia)
+- reclamos-maplish-mercadopago.md — cómo responder reclamos de MP de Maplish y estado del #5632004558
