@@ -16,3 +16,4 @@ Ruta del proyecto: C:\Users\AGUSTIN\Desktop\Ebook new juego del deseo (2026-11-2
 - navegador-jdd-impultienda.md — Impultienda de JDD: Chrome chrome-jdd 9446, las 11 tiendas, función "Clonar a otros países" (cómo se hizo Italia)
 - reclamos-maplish-mercadopago.md — cómo responder reclamos de MP de Maplish y estado del #5632004558
 - comparacion-sinlimites-shopify-vs-impultienda.md — conversión Sin Límites Shopify AR vs Impultienda y cómo sacar los datos de cada una
+- clon-juego-bulgaria.md — clon de The Desire Game a Bulgaria (14/12): costo, upsell salteado, API del clonador; Eslovenia va a mano
