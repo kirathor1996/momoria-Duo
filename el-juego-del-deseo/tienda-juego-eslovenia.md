@@ -11,3 +11,4 @@
 - TRAMPA: subir a Impultienda desde un servidor local (fetch a 127.0.0.1) se cuelga en Chrome; subir con base64 dentro del JS o copiar desde /storage/v1/object/authenticated/downloads/<path> en el navegador.
 - No existe app a distancia en esloveno: el PDF "Način na daljavo" manda a sinlimites-latam-distancia (español). El PDF principal de la tienda de la app SI manda a sinlimites-latam-app (español).
 - Cobros (Impulpay apagado) y píxel: los conecta el socio.
+- (14/12) PLAN PARA EL 15/12: el usuario sube A MANO los PDF que faltan (juego, Tematski večeri, Detektivski, Popoln zaključek, Seks ki znova zaneti, Fix PE): no tocarlos. Ese día hacemos el video de la app en búlgaro y en esloveno (hoy está en inglés en las dos landings) y las apps Sin Límites propias de BG y SI (hoy los PDF mandan a la app latam en español / us en inglés), incluida la versión a distancia.
