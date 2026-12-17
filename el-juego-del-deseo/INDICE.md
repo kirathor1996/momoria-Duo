@@ -19,3 +19,4 @@ Ruta del proyecto: C:\Users\AGUSTIN\Desktop\Ebook new juego del deseo (2026-11-2
 - clon-juego-bulgaria.md — clon de The Desire Game a Bulgaria (14/12): costo, upsell salteado, API del clonador; Eslovenia va a mano
 - tienda-juego-eslovenia.md — tienda del juego en Eslovenia (thedesiregame-si): copia sin tokens de BG, landing e imágenes traducidas a mano, mercado EUR, PDFs todavía en búlgaro
 - apps-sinlimites-bg-si.md — apps Sin Límites en búlgaro y esloveno (principal y a distancia): carpetas/zips, scripts de traducción, falta publicarlas y cambiar los links de los PDF
+- investigacion-formatos-mundo.md — Excel de formatos de venta, referentes, ángulos y creativos del nicho en el mundo (17/12) y las ideas propuestas para escalar
