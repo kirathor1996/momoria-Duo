@@ -1,7 +1,14 @@
-# Sin Pausa: reto de 100 días para parejas (2026-12-24)
+# Sin Pausa: reto de 100 días para parejas (estado leído el 2026-12-24)
 
-- Chat de claude.ai "Reto de 100 días digital": https://claude.ai/chat/8ed22853-d878-4ffe-904c-f203cef1d657 (última actividad 12/12; figuraba con una pregunta de Claude sin responder).
-- Según el resumen guardado del chat: reto de intimidad de 100 días inspirado en una pareja de Instagram, presentado como "experimento" (sin prometer resultados de plata ni espirituales, por las políticas de Meta). Fases: ebook de 134 páginas, app complementaria y lanzamiento en Impultienda. El resumen está cortado: no confirma cuánto quedó terminado.
-- La cuenta de Impultienda de Sin Pausa/Squishy (squishyclubbox) es distinta de la de El Juego del Deseo; no abrirla en el Chrome del equipo.
-- Los mensajes completos no están en la PC ni se hallaron archivos en PC/Drive (búsqueda del 24/12).
-- Truco: la app de Claude guarda lista y resúmenes de chats en %APPDATA%\Claude\IndexedDB (V8 + snappy), no los mensajes de todos.
+Chat de claude.ai "Reto de 100 días digital": https://claude.ai/chat/8ed22853-d878-4ffe-904c-f203cef1d657 (último mensaje 12/12). Reto de intimidad presentado como "experimento" (sin prometer plata ni resultados espirituales, por Meta).
+
+Hecho (según el chat, 10/12):
+- Ebook de 134 páginas + 3 bonos PDF (bitácora/tracker, 50 retos extra, guía de lenguajes del placer), cargados en Impultienda.
+- Página publicada: sinpausa.impultienda.ar (cuenta squishyclubbox, 3/3 tiendas: Maplish, Cartas Navideñas, Sin Pausa). AR$ 19.990, tachado 39.990. Sin testimonios ni garantía.
+
+Falta:
+- Quedó sin contestar: cómo armar Sin Pausa para todo LATAM (hoy cobra a todos en ARS). Ya se había acordado: AR ARS 19.990, México MXN 299, resto conversión automática. Maplish ya lo resolvió con Multidivisa + Markets en la misma cuenta.
+- Medios de pago, píxel de Meta, mail (hoy kirathor1996, va sinpausaoficial@gmail.com), valores de bonos escritos en pesos en la landing, revisar portada del bono 3.
+- App: solo demo (guarda en el navegador). Falta Supabase + Vercel/Netlify y decidir: A regalo / B upsell ~US$14,99 (recomendado) / C producto aparte con suscripción. Código y archivos viven en ese chat, no en la PC.
+
+Truco para leer un chat de claude.ai: abrirlo en la app de escritorio (Start-Process "claude://claude.ai/chat/<id>"), esperar ~25 s y los últimos mensajes quedan en %APPDATA%\Claude\IndexedDB (V8 + snappy).
