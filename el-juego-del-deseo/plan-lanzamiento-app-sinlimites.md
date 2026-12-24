@@ -17,7 +17,5 @@
 - Sección sections/jdd-nueva-coleccion.liquid (key jdd_nueva_coleccion). Archivos en "propuesta web app": jdd-nueva-coleccion.liquid (ES), -alemania-de.liquid (DE), -eeuu-en.liquid (EN). Respaldos de la home de prueba: backup-index-antes-de-seccion-2026-11-26.json y backup-index-version-alemana-2026-11-26.json.
 - Portadas en "portada producto app": portada-1x1-v1.png (ES), portada-alemania-das-spiel-der-lust.png (DE), portada-eeuu-the-desire-games.png (EN). Scripts scripts/portada_producto(_de|_en).py; capturas traducidas en %TEMP%\apptest\hd_de / hd_en (textos reemplazados en el DOM vía run3.mjs).
 
-## Maqueta para eljuegodeldeseo.com (AR, 2026-11-26)
-- La home es una landing de un solo producto (tema Shrine PRO: hero oferta, dolor, mazos, qué vas a lograr, producto, bonos, FAQ, reseñas, dónde), sin menú ni header; solo 1 colección (frontpage). Compra por /cart/add (variantes Digital 52277098709287 y Física 52277093564711).
-- Propuestas: sección "Colección Sin Límites" entre Bonos y FAQ (Custom liquid), o sumar la app como 5º upsell (primero) del carrito lateral, que ya tiene Kamasutra, 100 Juegos, De Cero a Mil y Cofre (cero cambio de estructura). Para anuncios: página de producto propia, sin tocar la home.
-- Archivos (solo maqueta, no se subió nada): Desktop\Ebook new juego del deseo\propuesta web app\ (seccion-nueva.html, carrito-con-app.png, PNG celular/compu, codigo-nueva-coleccion-y-popup.txt).
+## eljuegodeldeseo.com (AR)
+- La home es una landing de un solo producto (tema Shrine PRO), sin menú ni header; compra por /cart/add (variantes Digital 52277098709287 y Física 52277093564711). La app se vende aparte en /pages/sin-limites (ver comparacion-sinlimites-shopify-vs-impultienda.md).

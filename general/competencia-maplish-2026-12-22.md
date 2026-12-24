@@ -11,5 +11,5 @@ Biblioteca de Meta (AR, anuncios cargados al hacer scroll = piso, no total) y la
 - mapaingles.impultienda.ar: US$ 17, SIN audio.
 
 Lo que tienen y Maplish no: testimonios, cara de profe, más bonos (4-15 vs 3), ejercicios incluidos, garantía con devolución, dos planes, muchos más anuncios (Maplish: 6 videos distintos activos).
-Lo que Maplish tiene y casi nadie: audio en los 300 mapas + app. TRAMPA: la landing viva dice "Sin app, sin internet" y no menciona la app.
+Lo que Maplish tiene y casi nadie: audio en los 300 mapas + app. (La landing nombra la app desde el 22/12.)
 OJO: los testimonios de Mariana S., Camila R., Lucas F., Patrícia M. y Fernanda R. son el mismo texto en 3 sitios distintos: copiados, no usarlos.
