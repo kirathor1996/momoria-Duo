@@ -12,3 +12,5 @@ Falta:
 - App: solo demo (guarda en el navegador). Falta Supabase + Vercel/Netlify y decidir: A regalo / B upsell ~US$14,99 (recomendado) / C producto aparte con suscripción. Código y archivos viven en ese chat, no en la PC.
 
 Truco para leer un chat de claude.ai: abrirlo en la app de escritorio (Start-Process "claude://claude.ai/chat/<id>"), esperar ~25 s y los últimos mensajes quedan en %APPDATA%\Claude\IndexedDB (V8 + snappy).
+
+Boceto de la página LATAM (24/12, esperando OK, NO publicado): Desktop\Sin Pausa - boceto pagina\boceto-sin-pausa-latam.html (todo bajo la clase .sp, listo para pegar sacando lo marcado "SOLO BOCETO" y los bloques .hueco; botones a /checkout; imágenes ya están en el CDN de Impultienda). Precios de prueba: AR 19.990, MX 299 (tachado 599, sugerido), base US$ 12,90. La página publicada seguía online el 24/12: curl da 403, pero Chrome headless la abre. OJO: sinpausa.vercel.app es de OTRA empresa (sistema de ventas), no es la app. Agustín dice que la app ya está lista; no se pudo comprobar, falta el link.
