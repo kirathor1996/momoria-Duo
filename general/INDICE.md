@@ -13,4 +13,5 @@ Ruta del proyecto: C:\Users\AGUSTIN\AppData\Roaming\Duo\entornos\general
 - competencia-maplish-2026-12-22.md — competidores de Maplish en AR: precios, bonos, garantías, anuncios y qué tienen que nosotros no (2026-12-22)
 - competencia-mapa-tributario.md — en qué países pauta el Mapa Tributario/Mapa Fiscal (Impultienda), sus páginas de FB y una trampa de la Biblioteca (2026-12-15)
 - telegram-reportes-juego-deseo.md — cómo leer el grupo Negocios con DamicoBULL (bot Rentabilidad CS) y Excel de octubre 2026 (2026-11-25)
-- sin-pausa-reto-100-dias.md — app/ebook para parejas "Sin Pausa": qué es, link del chat, cuenta de Impultienda y boceto v2 de la página con la app (2026-12-26)
+- sin-pausa-reto-100-dias.md — app/ebook para parejas "Sin Pausa": página v2 publicada, estado de la tienda (sin pagos), upsells y ruleta pendientes (2026-12-26)
+- curso-verticales-ofertas.md — verticales y filtros de oferta del curso Launch Expert, y dónde leer el curso completo (2026-12-26)
