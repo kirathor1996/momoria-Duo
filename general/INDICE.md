@@ -18,3 +18,4 @@ Ruta del proyecto: C:\Users\AGUSTIN\AppData\Roaming\Duo\entornos\general
 - caza-diabetes-2026-12-26.md — ofertas digitales de diabetes encontradas y scripts reutilizables para cazar en la Biblioteca (2026-12-26)
 - sin-pausa-paises-y-paginas.md — Sin Pausa: grupos de países, precios por moneda, páginas por país y qué traba la multidivisa (2026-12-26)
 - sin-pausa-creativos-estaticos.md — Sin Pausa: creativos, campaña de Meta LATAM cargada en pausa (ids), página e IG reutilizados de Maplish y trampas (2026-12-28)
+- sin-pausa-ingles-eeuu.md — Sin Pausa en inglés sobre la tienda de Maplish: página armada sin publicar, respaldo y qué falta (2026-12-28)
