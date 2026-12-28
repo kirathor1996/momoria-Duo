@@ -13,6 +13,7 @@ El usuario definió la marca **MAPLISH** (el provisorio "INGLÉS ORDENADO" ya no
 - TRAMPA TTS: "del A1" suena "de la 1"; "sin cuotas" suena "cinco cuotas"; con texto largo el clon inventa palabras al final; escribir "a uno"/"ce dos". Verificar con faster-whisper.
 
 ## Página de Facebook e Instagram
+- (2026-12-28) OJO: la página 1392227443981721 y @maplishoficial se reutilizaron para Sin Pausa por decisión de Agustín (ver sin-pausa-creativos-estaticos.md). Para Maplish queda @maplish_; antes de volver a pautar Maplish hace falta otra página.
 - (2026-11-25) Página creada desde el Facebook de Agustina: https://www.facebook.com/profile.php?id=61596679392923 (Educación, Empresa, maplish.oficial@gmail.com), con logo, portada y presentación (FACEBOOK_MAPLISH, crear_fb.py). Página para anuncios: ID 1392227443981721 (no figura en promote_pages pero Agustina tiene ADVERTISE).
 - WhatsApp no conectado e invitaciones no enviadas (a decidir por el usuario).
 - Instagram @maplishoficial (IG 17841476193328034, vinculado a la página): 6 carruseles publicados (Escritorio/video para mapas de ingles/INSTAGRAM_MAPLISH). TRAMPA: el token de Ads Manager no publica en IG (#10); se publica por la web con herramientas/cdp/igpost.js (IGN=n), recorte 4:5 obligatorio. Fijar publicaciones solo en la app.

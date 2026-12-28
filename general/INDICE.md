@@ -17,4 +17,4 @@ Ruta del proyecto: C:\Users\AGUSTIN\AppData\Roaming\Duo\entornos\general
 - curso-verticales-ofertas.md — verticales y filtros de oferta del curso Launch Expert, y dónde leer el curso completo (2026-12-26)
 - caza-diabetes-2026-12-26.md — ofertas digitales de diabetes encontradas y scripts reutilizables para cazar en la Biblioteca (2026-12-26)
 - sin-pausa-paises-y-paginas.md — Sin Pausa: grupos de países, precios por moneda, páginas por país y qué traba la multidivisa (2026-12-26)
-- sin-pausa-creativos-estaticos.md — Sin Pausa: 10 estáticos y 2 videos LATAM neutro ya hechos (sin OK aún), dónde están, cómo se generan en ElevenLabs y trampas (2026-12-28)
+- sin-pausa-creativos-estaticos.md — Sin Pausa: creativos, campaña de Meta LATAM cargada en pausa (ids), página e IG reutilizados de Maplish y trampas (2026-12-28)
