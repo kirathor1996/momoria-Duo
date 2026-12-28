@@ -17,3 +17,4 @@ Ruta del proyecto: C:\Users\AGUSTIN\AppData\Roaming\Duo\entornos\general
 - curso-verticales-ofertas.md — verticales y filtros de oferta del curso Launch Expert, y dónde leer el curso completo (2026-12-26)
 - caza-diabetes-2026-12-26.md — ofertas digitales de diabetes encontradas y scripts reutilizables para cazar en la Biblioteca (2026-12-26)
 - sin-pausa-paises-y-paginas.md — Sin Pausa: grupos de países, precios por moneda, páginas por país y qué traba la multidivisa (2026-12-26)
+- sin-pausa-creativos-estaticos.md — Sin Pausa: referencias de la Biblioteca, formatos y plan de los 10 estáticos (2026-12-28)
