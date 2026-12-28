@@ -7,4 +7,5 @@
 - Respaldo de Maplish al 28/12 (landing, productos, funnels, ventas): _fuentes\respaldo Maplish (en_respaldo.js, solo lee). El contenido HTML de las ofertas post compra NO está en ese respaldo.
 - Maplish: sin campañas activas (último gasto 23/12), última venta 23/12, 118 ventas, US$ 1.383,55.
 - Precio usado en la vista: US$ 19,90, tachado 38 (el de EE.UU. en Sin Pausa). Falta definir Reino Unido, Canadá y Australia, y si se mantiene el nombre "Sin Pausa" en inglés.
-- Falta traducir: ebook (134 págs), app, 3 bonos, 2 upsells (10 audios + Hotel), ofertas y ruleta, anuncios.
+- Falta traducir: ebook (134 págs, 21.036 palabras), app, 3 bonos (2.004 + 1.493 + 1.363 palabras), 2 upsells (10 audios + Hotel, 1.547 palabras), ofertas y ruleta, anuncios.
+- (28/12, noche, leído en el panel con en_general.js y en_link.js) RESTOS DE MAPLISH a cambiar: entrega = carpeta de mapas (folders/1EW3obpSOkGHqfyqKA-_q1F5KNJ4-_dum), nombre de la tienda y del checkout "Maplish", soporte maplish.oficial@gmail.com, descripción "MAPLISH: 300 mapas mentales...", 0 bonos cargados, 2 upsells de Maplish. Argentina paga AR$ 14.990 ahí. El checkout US muestra "7 people are buying right now" (sin decidir).
