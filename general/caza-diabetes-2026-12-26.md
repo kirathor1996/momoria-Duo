@@ -7,3 +7,4 @@ Agustín pidió páginas y productos digitales de diabetes en todo el mundo (mí
 - TRAMPA: el Chrome headless del 9444 se cierra solo cada tanto; barrido.mjs lo vuelve a levantar. No correr dos scripts a la vez.
 - La URL con view_all_page_id esta vez sí devolvió el total de anuncios sin sesión.
 - (2026-12-30) Recomendación mía (sin decisión de Agustín todavía): recetario sin azúcar en formato 3 libros, lanzado en Italia (3 competidores digitales: Sophia Brown, Zero Zucchero, lacuisinedale). Alemania tiene 1 solo (Sophia Brown) = demanda sin validar según la skill cazar. Medido con 3 búsquedas por idioma.
+- (2026-12-30) Agustín DECIDIÓ hacer este producto (recetario diabéticos) con la imagen de una señora como cara de las recetas. Propuesta: "Nonna Rosa" (personaje ficticio, sin títulos médicos), 3 libros, Italia, €19,90. Imagen pendiente: Higgsfield sin créditos (0,9, plan free).
