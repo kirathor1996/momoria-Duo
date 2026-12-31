@@ -19,7 +19,7 @@ Agustín quiere pautar en todo LATAM, EE.UU., Alemania, España y países cercan
 ## Entrega y upsells
 - Links externos: principal -> sinpausa-app.netlify.app, los 3 bonos -> carpeta Bonos (pública) folders/1y_s0hYhvgIlXiMmKW87qL0kyaj13kcS0, con los bonos (Bono 1 con acceso a la app) y el ebook de 134 págs. TRAMPA: el link externo REEMPLAZA al PDF. NO confundir con "3 - Bonos de regalo", que es de Maplish.
 - Drive: sinpausaoficial@gmail.com (UNA "l"), sesión en el Chrome 9445 (drive/u/1).
-- UPSELLS Y RULETA CARGADOS, funnel PAUSADO (prender al 2do/3er día de anuncios, M12). Funnel "Disparar siempre" 1ab9176e-aa02-461b-ae2d-379ae9436337: A Dos Oídos (0 %) -> si rechaza ruleta 50 % -> Hotel (0 %) -> si rechaza ruleta 50 %. HTML: _fuentes\oferta1_final.html, oferta2_final.html, ruleta_impultienda.html. Demo OK (AR 45.000/22.500, ES 29 EUR, MX 575,98 MXN). Con descuento 0 el tachado 85.000 no se muestra.
+- UPSELLS Y RULETA CARGADOS, funnel ACTIVO desde el 31/12/2026 (OK de Agustín; cobro real de un upsell sin probar). Funnel "Disparar siempre" 1ab9176e-aa02-461b-ae2d-379ae9436337: A Dos Oídos (0 %) -> si rechaza ruleta 50 % -> Hotel (0 %) -> si rechaza ruleta 50 %. HTML: _fuentes\oferta1_final.html, oferta2_final.html, ruleta_impultienda.html. Demo OK (AR 45.000/22.500, ES 29 EUR, MX 575,98 MXN). Con descuento 0 el tachado 85.000 no se muestra.
 - Drive de upsells (públicos, lector): Upsell 1 folders/1bb3uEg4sLk44OWp1U0YdN_Y4IGU3uFSt (10 mp3), Upsell 2 folders/1hXfTj7jO1owj62_gLUJYCqx6JSFMZkzA (PDF + 4 mp3).
 
 ## Idioma y curso
