@@ -14,3 +14,5 @@
 - Tarjeta YA cargada en la cuenta (reemplaza "sin método de pago"). La página de FB se puede usar en los creativos y ya tiene Instagram vinculado (17841457031024730).
 - Piezas de anuncio: abuela-rosa\anuncios (version_anuncio.py): los videos llevan cierre "Toca el botón de abajo"; los de abuela-rosa\videos dicen "Link en mi perfil" y son para publicar en Instagram, no para pautar.
 - TRAMPA: la pestaña manage/campaigns del 9445 da "Failed to fetch"; usar la de manage/ads.
+
+(2026-12-31) DÓNDE SE VERIFICA EL TELÉFONO: Administrador de anuncios > Configuración de la cuenta publicitaria > Información de contacto (https://adsmanager.facebook.com/ads/manager/account_settings/information/?act=2489136459113293&business_id=1117033211296536). El celular cargado figura "Pendiente de confirmación".
