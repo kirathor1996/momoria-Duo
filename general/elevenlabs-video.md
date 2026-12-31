@@ -14,3 +14,5 @@ Agustín paga ElevenLabs (entra con su Google). La sesión está abierta en Chro
 
 (2026-12-30, ~20:40) Videos 2 (brownie) y 3 (bolitas) armados con Gabriela y cierre del libro: abuela-rosa\videos\Video-2-brownie.mp4 y Video-3-bolitas.mp4 (~34 s). Falta OK de Agustín. Video 4 (torta de ricota): guion e imágenes listos, faltan sus 4 clips (bash ab_lote.sh "" "4", después ab_vc.js y editar_video.py 4).
 Trampas: (1) Veo Lite puede inventar texto en pantalla: agregar al pedido "absolutely no letters, words, lists, captions or graphics appear anywhere in the frame" y revisar cuadro por cuadro. (2) Una pestaña nueva de Imagen y vídeo arranca en Seedance (más caro): usar ab_vid_prep.js, y ab_vid_gen.js no genera si el modelo no es Veo 3.1 Lite. (3) Chrome 9445 con pestañas colgadas: se arregló SIN reiniciarlo, matando sus procesos hijos de red, almacenamiento y gráficos (Chrome los levanta solo).
+
+(2026-12-30, ~21:25) Los 4 videos de Instagram armados (videos\Video-1..4*.mp4, copias en videos\celular). Falta OK de Agustín del 4 y las versiones para anuncio (cierre "Toca el boton").
