@@ -22,3 +22,4 @@ Ruta del proyecto: C:\Users\AGUSTIN\AppData\Roaming\Duo\entornos\general
 - abuela-rosa-pagina.md — recetario Abuela Rosa: dirección lacocinadelanonarosa.impultienda.ar, precios, upsells, archivos y pendientes (2026-12-30)
 - elevenlabs-video.md — cuenta paga de ElevenLabs: dónde está abierta, créditos y video con Veo 3.1 Lite (2026-12-30)
 - abuela-rosa-anuncios.md — Abuela Rosa: barrido de competidores, qué estáticos duran y creativos v2 (2026-12-30)
+- abuela-rosa-facebook.md — Abuela Rosa: página de Facebook (ids, qué tiene puesto y cómo manejarla) (2026-12-30)
