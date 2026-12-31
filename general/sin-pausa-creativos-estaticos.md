@@ -19,3 +19,4 @@
 - (2026-12-28) PUBLICADAS 6 imágenes 4:5 en @sinpausaparejas (Agustín pidió 6): 01, 02, 06, 05, 08, 07, con texto neutro sin precio. Script: herramientas/cdp/sp_igpost.js (IGN=nn, SECO=1 ensaya sin publicar; textos en sp_ig_caps.json). TRAMPA: al publicar, "Compartir en" ofrece el Facebook PERSONAL de Agustín (Agus Damico): dejar apagado, el script frena si está prendido. Página FB: el nombre seguía "Maplish" al revisar.
 - OJO: la app tiene textos en voseo (ej. "Marcá" en el semáforo): choca con anuncios en neutro para LATAM.
 - (2026-12-28) La página de Facebook ya se llama "Sinpausaparejas" (leído en la API); reemplaza lo dicho arriba sobre el nombre "Maplish".
+- (2026-12-30) La campaña SIN PAUSA ABO LATAM está ACTIVA (reemplaza "en pausa"): USD 37,33 gastados, 1 compra, leído por API.
