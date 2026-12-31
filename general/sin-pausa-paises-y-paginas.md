@@ -13,7 +13,7 @@ Agustín quiere pautar en todo LATAM, EE.UU., Alemania, España y países cercan
 - Cobros copiados de Maplish (Mercado Pago seller 252085739 + Impul Pay) y píxel 920973110537874 con token: decisión de Agustín. Correo de soporte: sinpausaoficial@gmail.com.
 - Medios de pago en los 16 países (sp_pagos.js): Argentina solo Mercado Pago (verificado, sin dólares); los otros 14 Impul Pay (Whop) con tarjeta en moneda local, México además OXXO y SPEI. HONDURAS NO MUESTRA NINGÚN MEDIO DE PAGO: sacado de la campaña con OK (quedan 15); para volver a sumarlo, probar antes su market en USD. Cobro real sin probar.
 - Píxel verificado (sp_pixel.js): PageView en / y /es e InitiateCheckout; Purchase SIN probar. Curso M14-006: producto nuevo = otra cuenta publicitaria y otro píxel; avisado a Agustín, sin decidir.
-- Checkout: cartel "X personas están comprando" APAGADO el 31/12 (OK de Agustín; sp_barra.js). "Garantía 7 días" sigue visible. Colombia con precio fijo CO$ 43.900 (tachado 87.900) desde el 31/12.
+- Checkout: cartel "X personas están comprando" APAGADO el 31/12 (OK de Agustín; sp_barra.js). "Garantía 7 días" sigue visible. Precios fijos redondeados el 31/12 (precio/tachado): CO 43.900/87.900, CL 12.990/25.990, PE 44,90/89,90, UY 529/1.059, PY 79.900/159.900, BO 149/299, GT 99/199, CR 5.700/11.500, DO 789/1.590. Verificar con sp_verprecio.js.
 - Plan Pro alcanza (3 tiendas, 3 bonos y 2 upsells por tienda; primer cobro 03/01/2027). Max haría falta para más upsells.
 
 ## Entrega y upsells
