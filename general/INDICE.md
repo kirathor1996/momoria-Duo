@@ -19,7 +19,7 @@ Ruta del proyecto: C:\Users\AGUSTIN\AppData\Roaming\Duo\entornos\general
 - sin-pausa-paises-y-paginas.md — Sin Pausa: grupos de países, precios por moneda, páginas por país y qué traba la multidivisa (2026-12-26)
 - sin-pausa-creativos-estaticos.md — Sin Pausa: creativos, campaña NUEVA de Meta LATAM en ABO, en pausa hasta el OK (ids), página e IG reutilizados de Maplish y trampas (2026-12-28)
 - sin-pausa-ingles-eeuu.md — NONSTOP (Sin Pausa en inglés, nonstop.impultienda.ar, ex tienda Maplish): página, bonos, upsells, ofertas y ruleta cargados (embudo en pausa), Drive vigente, bonos ya con link, link de la app, errores de la app y qué falta (2026-12-28)
-- abuela-rosa-pagina.md — recetario Abuela Rosa: dirección lacocinadelanonarosa.impultienda.ar, precios, upsells, archivos y pendientes (2026-12-30)
+- abuela-rosa-pagina.md — recetario Abuela Rosa: dirección lacocinadelanonarosa.impultienda.ar, precios, upsells, helados en el checkout, diseño del checkout, archivos y pendientes (2026-12-31)
 - elevenlabs-video.md — cuenta paga de ElevenLabs: dónde está abierta, créditos y video con Veo 3.1 Lite (2026-12-30)
 - abuela-rosa-anuncios.md — Abuela Rosa: barrido de competidores, qué estáticos duran y creativos v2 (2026-12-30)
 - abuela-rosa-facebook.md — Abuela Rosa: página de Facebook (ids, qué tiene puesto y cómo manejarla) (2026-12-30)
