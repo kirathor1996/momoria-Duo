@@ -32,3 +32,4 @@ ar_bump_prod.js (datos/pdf/mostrar), ar_chk_guardar.js, ar_bump_vivo.js (prueba 
 ## Pendiente
 - Compra de prueba real que incluya helados (entrega de los 4 PDF) y calentamiento.
 - Videos para Instagram: ver elevenlabs-video.md. Agustín los quiere con la señora de la portada (abuela-rosa\descargas\abuela.png), MISMA voz en todas las tomas, estilo https://vt.tiktok.com/YSJ6vc3sr6/ (recetas_carmen).
+- (2026-12-31) FAVICON cambiado y verificado en página y checkout: cara de la Abuela Rosa en círculo verde (abuela-rosa\img\favicon.png). Antes estaba el de Nonstop (respaldo: ref\favicon_anterior.png). Se carga con claude-navegador\maplish\ar_favicon.js <png>.
