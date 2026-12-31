@@ -15,4 +15,5 @@
 - Piezas de anuncio: abuela-rosa\anuncios (version_anuncio.py): los videos llevan cierre "Toca el botón de abajo"; los de abuela-rosa\videos dicen "Link en mi perfil" y son para publicar en Instagram, no para pautar.
 - TRAMPA: la pestaña manage/campaigns del 9445 da "Failed to fetch"; usar la de manage/ads.
 
-(2026-12-31) DÓNDE SE VERIFICA EL TELÉFONO: Administrador de anuncios > Configuración de la cuenta publicitaria > Información de contacto (https://adsmanager.facebook.com/ads/manager/account_settings/information/?act=2489136459113293&business_id=1117033211296536). El celular cargado figura "Pendiente de confirmación".
+(2026-12-31) DÓNDE SE VERIFICA EL TELÉFONO: Administrador de anuncios > Configuración de la cuenta publicitaria > Información de contacto (https://adsmanager.facebook.com/ads/manager/account_settings/information/?act=2489136459113293&business_id=1117033211296536). El celular cargado figura "Pendiente de confirmación" (el SMS no llega; líneas Claro).
+- TRAMPA (31/12): el WhatsApp del mismo número quedó CONFIRMADO, pero enseguida después Meta seguía rechazando los anuncios (3858013): pide verificar el celular. El modo validate_only da "success" igual, así que no sirve para saber si se destrabó: hay que correr ar_campana.js.
