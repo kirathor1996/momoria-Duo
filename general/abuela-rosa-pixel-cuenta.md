@@ -25,3 +25,5 @@
 (2026-12-31, 9:10) REVISIÓN PREVIA AL LANZAMIENTO: los 7 anuncios APROBADOS (activos), cuenta sana, gasto 0, inicio sigue 5/1/2027 3:00. La compra de prueba de Agustina (30/12 23:56, AR$19.990) figura ABANDONADA: no se pagó, así que Purchase y la entrega de los 3 PDF siguen SIN probar. Impultienda: 3 días de prueba del Plan Pro.
 - Las 118 ventas del panel de lacocinadelanonarosa son de cuando la tienda era Maplish: no son de Abuela Rosa.
 - Para revisar (solo leen): herramientas\cdp\ar_ventas.js (ventas y carritos, en pestaña nueva) y ar2_lanzar_chk.js (cuenta y eventos de los dos píxeles).
+
+(2026-12-31) LANZADA: Agustín pidió no esperar al 5/1. Inicio de los 7 conjuntos pasado a 31/12/2026 09:11 BA (ar2_lanzar_ya.js), USD 35/día. Salió SIN compra de prueba pagada (se le avisó). Reemplaza todo "inicio 5/1/2027" de arriba.
