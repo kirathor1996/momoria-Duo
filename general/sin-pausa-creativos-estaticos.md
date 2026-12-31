@@ -4,6 +4,9 @@
 - "SIN PAUSA | ABO 1-6-1 testeo | LATAM | 29-12" 120250812217630491 está ACTIVA (30/12: USD 37,33 gastados, 1 compra, leído por API). ABO, un conjunto por creativo, USD 30/día = 6 x USD 5, 15 países sin Honduras, 18-65 Advantage+, compra con píxel 920973110537874, IG @sinpausaparejas, link sinpausa.impultienda.ar, sin multianunciante. Creativos (creative_id): IMG 02 3000712886967290, IMG 04 2171036700442688, IMG 05 2388763955352896, IMG 09 1182849817448963, VID 1 2708801759546041, VID 2 2234975570439574.
 - Scripts herramientas/cdp: sinpausa_nueva.js (crea, reanudable), sinpausa_ver_nueva.js (solo lee), sinpausa_nueva_estado.json, sinpausa_auditar.js. TRAMPA: crear creativos en paralelo da error 1487390; de a uno entra.
 
+- EMBUDO al 31/12 11:10 (3er día): USD 68,10, 5.794 impresiones, CTR 2,42 %, 140 clics, 123 visitas, 18 pagos iniciados, 2 compras (USD 25,15), CPA 34, ROAS 0,37. Argentina: USD 45,37, 14 pagos iniciados, 1 compra. En la tienda: 2 cobradas (CO por PSE, AR por Mercado Pago) y 1 Nequi pendiente del mismo comprador de CO. El checkout anda. OJO: InitiateCheckout se dispara al ABRIR el checkout, sin cargar datos; el 31/12 hubo 5 en una hora con 2 visitas.
+- Scripts de lectura: herramientas/cdp sp_embudo.js, sp_hoy.js; claude-navegador/maplish sp_ventas_ver.js, sp_estad_ver.js, sp_cel.js. TRAMPA: si una pestaña de Ads Manager da 'Error loading application', usar el id de otra pestaña abierta.
+
 ## Creativos hechos (28/12, ElevenLabs, sesión de Agustín, Chrome 9445)
 - 10 estáticos (4:5 y 9:16) + 2 videos 9:16 (30 y 27 s), español neutro LATAM, sin precio. Carpeta: Desktop\Sin Pausa - creativos\Listos LATAM neutro (28-12).
 - Pedido de Agustín: foco en "app para reconectar con la pareja", no en juego picante.
