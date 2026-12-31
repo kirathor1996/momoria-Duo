@@ -23,4 +23,4 @@ Ruta del proyecto: C:\Users\AGUSTIN\AppData\Roaming\Duo\entornos\general
 - elevenlabs-video.md — cuenta paga de ElevenLabs: dónde está abierta, créditos y video con Veo 3.1 Lite (2026-12-30)
 - abuela-rosa-anuncios.md — Abuela Rosa: barrido de competidores, qué estáticos duran y creativos v2 (2026-12-30)
 - abuela-rosa-facebook.md — Abuela Rosa: página de Facebook (ids, qué tiene puesto y cómo manejarla) (2026-12-30)
-- abuela-rosa-pixel-cuenta.md — Abuela Rosa: cuenta publicitaria Testeo USD 2, píxel nuevo y campaña ABO Argentina armada en pausa (ids, falta verificar teléfono) (2026-12-31)
+- abuela-rosa-pixel-cuenta.md — Abuela Rosa: campaña ABO Argentina VIGENTE en la cuenta La Cocina De Alba (inicio 5/1/2027), los dos píxeles de la tienda, y la de Testeo USD 2 trabada por el teléfono (2026-12-31)
