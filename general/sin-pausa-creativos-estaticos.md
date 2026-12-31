@@ -7,6 +7,8 @@
 - EMBUDO al 31/12 11:10 (3er día): USD 68,10, 5.794 impresiones, CTR 2,42 %, 140 clics, 123 visitas, 18 pagos iniciados, 2 compras (USD 25,15), CPA 34, ROAS 0,37. Argentina: USD 45,37, 14 pagos iniciados, 1 compra. En la tienda: 2 cobradas (CO por PSE, AR por Mercado Pago) y 1 Nequi pendiente del mismo comprador de CO. El checkout anda. OJO: InitiateCheckout se dispara al ABRIR el checkout, sin cargar datos; el 31/12 hubo 5 en una hora con 2 visitas.
 - Scripts de lectura: herramientas/cdp sp_embudo.js, sp_hoy.js; claude-navegador/maplish sp_ventas_ver.js, sp_estad_ver.js, sp_cel.js. TRAMPA: si una pestaña de Ads Manager da 'Error loading application', usar el id de otra pestaña abierta.
 
+- PLAN ACORDADO con Agustín (31/12): dejar correr la campaña un día más sin tocarla y mirar el cierre el 01/01/2027 contra el EMBUDO de arriba. Si sigue mal, en este orden: 1) apagar solo los anuncios flojos; 2) mejorar la oferta en la misma página (precio más bajo en Argentina u oferta más fuerte); 3) cargar 5-10 anuncios nuevos, casi todos videos; 4) si tampoco vende, apagar Sin Pausa y pasar a otro producto. Pedir OK antes de cada cambio en campaña o precios. No rehacer la página: visita a checkout 14,6 % (curso 10 %).
+
 ## Creativos hechos (28/12, ElevenLabs, sesión de Agustín, Chrome 9445)
 - 10 estáticos (4:5 y 9:16) + 2 videos 9:16 (30 y 27 s), español neutro LATAM, sin precio. Carpeta: Desktop\Sin Pausa - creativos\Listos LATAM neutro (28-12).
 - Pedido de Agustín: foco en "app para reconectar con la pareja", no en juego picante.
