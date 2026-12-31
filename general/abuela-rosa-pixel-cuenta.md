@@ -9,3 +9,8 @@
 - Impultienda: prueba gratis del Plan Pro, quedaban 4 días el 30/12; después cobra solo.
 - TRAMPA: en headless sin userAgent normal el píxel carga pero no manda eventos. Verificar con abuela-rosa\ref\pxv.js.
 - TRAMPA: al generar el token en Meta queda visible en pantalla: no sacar captura en ese paso.
+
+(2026-12-31) CAMPAÑA ARMADA EN PAUSA: "ABUELA ROSA | ABO 1-7-1 testeo | AR" 120252961366310561, 7 conjuntos de USD 5 (USD 35/día), solo AR, 18-65 Advantage+, compra con el píxel nuevo, inicio 5/1/2027 3:00 BA. Conjuntos y 7 creativos listos; ANUNCIOS SIN CREAR: Meta pide verificar un teléfono en la cuenta (error 3858013), lo hace Agustín. Después: correr herramientas\cdp\ar_campana.js (reanudable, estado en ar_campana_estado.json) con `node cdp.mjs 9445 ar_campana.js 'adsmanager\.facebook\.com/adsmanager/manage/ads'`, y ar_campana_ver.js para revisar (solo lee).
+- Tarjeta YA cargada en la cuenta (reemplaza "sin método de pago"). La página de FB se puede usar en los creativos y ya tiene Instagram vinculado (17841457031024730).
+- Piezas de anuncio: abuela-rosa\anuncios (version_anuncio.py): los videos llevan cierre "Toca el botón de abajo"; los de abuela-rosa\videos dicen "Link en mi perfil" y son para publicar en Instagram, no para pautar.
+- TRAMPA: la pestaña manage/campaigns del 9445 da "Failed to fetch"; usar la de manage/ads.
