@@ -6,3 +6,4 @@
 - Sin publicaciones propias todavía (solo las automáticas de foto y portada).
 - Manejo: herramientas\cdp\dr.mjs y fb_subir.mjs (sube un archivo por el selector) en el Chrome 9445. TRAMPA: para editar hay que "Cambiar" al perfil de la página; después volver a Sinpausaparejas, que era el perfil activo.
 - (30/12) Instagram de Abuela Rosa: Agustín dice que lo abrieron en "el perfil de Google de Agustina", pero NO aparece en el Chrome 9445 (cuentas cargadas: sinpausaparejas, somosaromeoficial, tallerencasaoficial, 365promesasdediosoficial, a.damico96) ni hay visitas recientes a instagram.com en los perfiles de Chrome de la PC. Falta el @ o que inicien sesión en el 9445.
+- (30/12) Aclaró: la sesión del Instagram de la abuela está abierta en su MacBook. No pasa a la PC; el Centro de cuentas visto desde el 9445 (el de Agus Damico) tampoco lo lista.
