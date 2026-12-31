@@ -21,3 +21,7 @@
 (2026-12-31) CAMPAÑA VIGENTE: por la traba del teléfono, Agustín pidió pasarla a la cuenta de antes, "La Cocina De Alba" act_1596834421363646 (business 4377696989216783), con el píxel de antes 920973110537874. Campaña 120250839511920491, mismo armado (ABO 1-7-1, 7 x USD 5, AR, inicio 5/1/2027 3:00), 7 anuncios creados y en revisión. Figura ACTIVA: la prendieron desde el Administrador a las 00:26 (no fue el script). Estado en ar2_campana_estado.json; ar2_campana_ver.js solo lee; ar2_log.js muestra quién cambió qué.
 - La tienda ahora tiene los DOS píxeles con token (2276524506576623 y 920973110537874); PageView e InitiateCheckout verificados en ambos. Se sumó con "Usar un pixel de mis otras tiendas" en Configuración > Meta / Tracking > Editar (copia ID y token solo). Ese píxel también recibe Sin Pausa: mirar ventas por campaña, no el total del píxel.
 - La campaña de Testeo USD 2 (120252961366310561) queda EN PAUSA y sin anuncios, de reserva: no prender las dos.
+
+(2026-12-31, 9:10) REVISIÓN PREVIA AL LANZAMIENTO: los 7 anuncios APROBADOS (activos), cuenta sana, gasto 0, inicio sigue 5/1/2027 3:00. La compra de prueba de Agustina (30/12 23:56, AR$19.990) figura ABANDONADA: no se pagó, así que Purchase y la entrega de los 3 PDF siguen SIN probar. Impultienda: 3 días de prueba del Plan Pro.
+- Las 118 ventas del panel de lacocinadelanonarosa son de cuando la tienda era Maplish: no son de Abuela Rosa.
+- Para revisar (solo leen): herramientas\cdp\ar_ventas.js (ventas y carritos, en pestaña nueva) y ar2_lanzar_chk.js (cuenta y eventos de los dos píxeles).
