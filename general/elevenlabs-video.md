@@ -1,18 +1,18 @@
 # ElevenLabs: cuenta paga para voz y video (2026-12-30)
 
-Agustín paga ElevenLabs (entra con su Google). La sesión está abierta en Chrome 9445 (chrome-maplish). Plan Creator, 131.000 créditos/mes, el 30/12 quedaban ~52.700, renueva 6/1/2027. En Imagen y vídeo está Veo 3.1 Lite (el modelo del curso): clip 9:16 720p 8 s con audio, alcanzaban 21. Generar gasta créditos: pedir OK. Script de lectura: claude-navegador\maplish\ar_eleven_ver.js.
+Agustín paga ElevenLabs (entra con su Google). La sesión está abierta en Chrome 9445 (chrome-maplish). Plan Creator, 131.000 créditos/mes, renueva 6/1/2027 (quedaban 31.626 el 30/12 antes de generar varios clips). Veo 3.1 Lite (el modelo del curso): clip 9:16 720p 8 s con audio. Generar gasta créditos: pedir OK. Lectura: claude-navegador\maplish\ar_eleven_ver.js.
 
-(2026-12-30) FLUJO PROBADO (scripts claude-navegador\maplish): ab_img.js prompt.txt (imagen 9:16 con la abuela de referencia) -> ab_bajar.js -> ab_vid_prep.js imagen prompt.txt -> ab_vid_gen.js -> ab_vid_hd.js (el src del historial es 480p; el original 720p sale con "Descargar") -> ab_vc.js salida.mp3 "Voz" entrada.mp3 (Voice Changer v2, mantiene tiempos y labios) -> ffmpeg. Veo 3.1 Lite dijo la frase en español exacta. Salidas en entornos\general\abuela-rosa\videos. Voces en prueba: A Grandma Aurora, B Luisa, C Grandma Titina (falta que Agustín elija).
+## Flujo (scripts claude-navegador\maplish)
+ab_img.js prompt.txt (imagen 9:16 con la abuela de referencia) -> ab_bajar.js -> ab_vid_prep.js imagen prompt.txt -> ab_vid_gen.js -> ab_vid_hd.js (el src del historial es 480p; el original 720p sale con "Descargar") -> ab_vc.js salida.mp3 "Voz" entrada.mp3 (Voice Changer v2, mantiene tiempos y labios) -> ffmpeg. Imagen de cada toma: ab_img2.js con la imagen del clip 1 como referencia. Lote: ab_lote.sh "" "2 3 4" (saltea los _hd ya bajados). Buscador de voces: ab_voces2.js.
 
-(2026-12-30, noche) Agustín DESCARTÓ las voces A Grandma Aurora, B Luisa y C Grandma Titina. Segunda tanda enviada: D Gabriela, E Azu, F Gabiyoya (mexicanas maduras) y "original" (la voz que generó Veo, sin convertir). Falta que elija. Pide: voz clara, fluida y natural, nada robótica, la misma en todos los videos. Buscador de voces: ab_voces2.js.
+## Abuela Rosa
+- Voz ELEGIDA por Agustín: "Gabriela" (mexicana madura, Voice Changer v2). Pide voz clara, fluida y natural, nada robótica, la misma en todos los videos.
+- 4 videos de Instagram armados: entornos\general\abuela-rosa\videos\Video-1..4*.mp4 (copias en videos\celular). Edición: abuela-rosa\editar_video.py. Cierre de 5 s con el libro (abuela-rosa\cierre.py: img\tapa.jpg + videos\libro.mp3).
+- Falta OK de Agustín del video 4. Antes de publicar, poner el link de la tienda en el perfil de Instagram.
+- 3 imágenes publicitarias en abuela-rosa\creativos (creativos.py).
 
-(2026-12-30, noche) Agustín ELIGIÓ la voz D "Gabriela" (ElevenLabs, Voice Changer v2) para los 4 videos de Abuela Rosa. Video 1 armado: abuela-rosa\videos\Video-1-panqueques.mp4 (29,5 s, 1080x1920, subtítulos), falta su OK. Edición: abuela-rosa\editar_video.py (sumar videos 2-4 en VIDEOS). Trampas de Veo Lite: al dar vuelta comida funde piezas (pedir que no la toque) y el último medio segundo suele fundirse (recortar tras la voz). Imagen de cada toma: ab_img2.js con la imagen del clip 1 como referencia. Transcribir con modelo medium (small oye mal la voz convertida).
-
-(2026-12-30, noche) Agustín pidió que el video muestre el libro con la portada diciendo que ahí está la receta. Video 1 ahora 34,5 s: cierre de 5 s (abuela-rosa\cierre.py: portada real img\tapa.jpg + videos\libro.mp3, voz Gabriela por texto a voz; sirve para los 4). Copia sin libro: videos\Video-1-sin-libro.mp4. Falta su OK para hacer los videos 2-4; antes de publicar, poner el link de la tienda en el perfil de Instagram.
-
-(2026-12-30, ~20 h) Videos 2 brownie, 3 bolitas coco-limón, 4 torta ricota (trufas y torta de zanahoria se cambiaron por un aviso ERRÓNEO: sí están en el libro principal). Listas las 12 imágenes y v2_c1_hd; v2_c2 se lanzó y hay que bajarlo del historial (no regenerar). Lote: maplish\ab_lote.sh "" "2 3 4" (saltea los _hd ya bajados). Chrome 9445 se trabó (19,6 GB, ~30 visores de PDF abiertos): pendiente reinicio con OK. Aviso "Te quedan pocos créditos" de ElevenLabs tapa la pantalla (ab_comun lo cierra); saldo 31.626 antes de c2. 3 imágenes publicitarias listas en abuela-rosa\creativos (creativos.py).
-
-(2026-12-30, ~20:40) Videos 2 (brownie) y 3 (bolitas) armados con Gabriela y cierre del libro: abuela-rosa\videos\Video-2-brownie.mp4 y Video-3-bolitas.mp4 (~34 s). Falta OK de Agustín. Video 4 (torta de ricota): guion e imágenes listos, faltan sus 4 clips (bash ab_lote.sh "" "4", después ab_vc.js y editar_video.py 4).
-Trampas: (1) Veo Lite puede inventar texto en pantalla: agregar al pedido "absolutely no letters, words, lists, captions or graphics appear anywhere in the frame" y revisar cuadro por cuadro. (2) Una pestaña nueva de Imagen y vídeo arranca en Seedance (más caro): usar ab_vid_prep.js, y ab_vid_gen.js no genera si el modelo no es Veo 3.1 Lite. (3) Chrome 9445 con pestañas colgadas: se arregló SIN reiniciarlo, matando sus procesos hijos de red, almacenamiento y gráficos (Chrome los levanta solo).
-
-(2026-12-30, ~21:25) Los 4 videos de Instagram armados (videos\Video-1..4*.mp4, copias en videos\celular). Falta OK de Agustín del 4 y las versiones para anuncio (cierre "Toca el boton").
+## Trampas
+- Veo Lite: puede inventar texto en pantalla (agregar "absolutely no letters, words, lists, captions or graphics appear anywhere in the frame" y revisar cuadro por cuadro); al dar vuelta comida funde piezas (pedir que no la toque); el último medio segundo suele fundirse (recortar tras la voz). Transcribir con modelo medium (small oye mal la voz convertida).
+- Una pestaña nueva de Imagen y vídeo arranca en Seedance (más caro): usar ab_vid_prep.js; ab_vid_gen.js no genera si el modelo no es Veo 3.1 Lite.
+- Chrome 9445 con pestañas colgadas: se arregló SIN reiniciarlo, matando sus procesos hijos de red, almacenamiento y gráficos.
+- El aviso "Te quedan pocos créditos" tapa la pantalla (ab_comun lo cierra).
