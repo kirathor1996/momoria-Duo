@@ -36,3 +36,4 @@ Orden que pidió Agustín (30/12): 1) movimiento de las tarjetas de recetas al p
 - La tarjeta del bump trae sola un reloj "La oferta expira en..." que pone Impultienda (nosotros no configuramos minutos).
 - El curso dice sumar el bump a los 3-4 días: si llega gente al checkout y no compra, es lo primero a sacar (activar "Disponible solo en post-compra" en el producto).
 - Scripts en claude-navegador\maplish: ar_bump_prod.js (datos/pdf/mostrar), ar_chk_guardar.js, ar_bump_vivo.js (prueba en vivo, solo lectura).
+- (2026-12-31) El PDF de helados también está en el Drive de Agustín: G:\Mi unidad\la cocina de la abuela Rosa\PDF\Bump-Helados-sin-azucar.pdf.
