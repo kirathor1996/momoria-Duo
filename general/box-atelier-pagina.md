@@ -14,3 +14,8 @@
 ## Antes de publicar
 - La tienda de cartas está viva (Papá Noel; Reyes vence el 06/01): respaldar HTML y confirmar que no haya campañas apuntando.
 - Cambiar subdominio, correo de soporte, píxel, medios de pago por país. No activar el sello de 7 días (la página promete 30).
+
+## Carga en Impultienda (2027-01-02)
+- Agustín ordenó cargarla en cartasnavidenas. Todavía NO cargada: la sesión de Impultienda del Chrome 9333 (claude-navegador\perfil) está vencida, espera que él ingrese.
+- Script listo: node entornos\general\lumora\scripts\publicar.js (con NODE_PATH de claude-navegador): respalda el HTML actual, sube la foto, pega y verifica. No probado contra el panel.
+- El checkout sigue vendiendo la Carta de Papá Noel hasta cambiar el producto.
