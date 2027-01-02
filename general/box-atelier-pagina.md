@@ -1,20 +1,16 @@
-# The Box Atelier (cajas rígidas, EE.UU. y Tier 1 inglés)
+# Página de moldes de CARTERAS (modelo Lumora, inglés Tier 1)
 
-(2027-01-02) Agustín cambió la modelo: ya NO se hace la de papelariaemksa (carpeta caixa); se modela https://gb.lumora-dp.com/ps (The Gift Box Blueprint, US$19,99 tachado 97, 500 proyectos, 4 bonos, garantía 30 días). Decidido por él: publicar en Impultienda en la tienda de "Cartas Navideñas" (cartasnavidenas.impultienda.ar) y pautar en EE.UU. y los países que se pueda, en inglés.
+(2027-01-02) Agustín quiere la página para HACER CARTERAS, no cajas. El link que pasó (gb.lumora-dp.com/ps) es el de cajas; la modelo correcta es https://bpv.lumora-dp.com/ ("The Bag Pattern Vault": 500+ moldes de bolsos para coser, US$19,99, 5 bonos, garantía 30 días). Publicar en Impultienda en la tienda de cartas (cartasnavidenas.impultienda.ar), pautar en US, GB, CA, AU, IE, NZ.
 
 ## Estado
-- Borrador armado, SIN publicar: entornos\general\lumora\armar.py -> pagina.html (para Impultienda, con {{price}}) y vista.html (vista previa). Marca propuesta "The Box Atelier™" (sin aprobar). Comparación en lumora\ref\comparacion_cel.png y comparacion_pc.png.
-- El producto NO existe todavía. La página promete 500 proyectos (10 estilos x 50 medidas), plantillas Letter/A4 y 4 bonos: generarlos antes de vender.
+- Borrador SIN publicar: entornos\general\lumora\bolsos\armar.py -> pagina.html (Impultienda, con {{price}}) y vista.html. Marca propuesta "The Bag Atelier™" (sin aprobar). Sin precio tachado (la modelo no tiene). Foto: bolsos\img\carteras.jpg (ElevenLabs, 268 créditos); al publicar subirla a Recursos y cambiar el src.
+- El producto NO existe: 10 estilos x 50 medidas, Letter/A4, costura de 1/2 pulgada incluida, pasos numerados, licencia de venta, 4 bonos. Los 10 estilos habría que coserlos de prueba antes de vender.
+- La versión de cajas quedó guardada en lumora\ (descartada, no publicar).
 
 ## Competidor (Olivia Davies, page_id 1392681703925660, al 2027-01-02)
-- 72 anuncios: 46 de cajas (destino https://gb.lumora-dp.com/, misma página que /ps) y 26 de moldes de bolsos. El de cajas más viejo es del 11/12 (22 días), sin creativos duplicados, mismo texto en 36; 27 lanzados desde el 29/12.
-- Países: US, GB, CA, AU, IE, NZ. Examen del curso: todavía no llega a 50+ anuncios ni 45 días, y no hay arbitraje (ya está en inglés). Avisado a Agustín.
+- Carteras (bpv): 26 anuncios, 24 en video, 2 textos, el más viejo del 11/12 (22 días). Cajas (gb): 46.
+- Curso: pide más de 45-50 anuncios y 2 semanas corriendo; carteras cumple el tiempo, no la cantidad.
 
 ## Antes de publicar
-- La tienda de cartas está EN VIVO con Papá Noel (y upsell Reyes, vence el 06/01): respaldar el HTML y confirmar que no haya campañas apuntando ahí.
-- Cambiar subdominio, correo de soporte (hoy cartasmagicasoficial), píxel nuevo, medios de pago por país. No activar el sello de garantía de 7 días (la página promete 30).
-
-## Versión 2 (2027-01-02, pedido "cambiá el parafraseo y mejorá puntos"; sin aprobar todavía)
-- Textos nuevos + cajas dibujadas por código, muestra de un plano con medidas, comparación, 3 pasos, para quién, 4 bonos con tapa, barra de compra fija en celular. Versión anterior: lumora\armar_v1.py y pagina_v1.html.
-- El producto ahora además tiene que traer: medidas en pulgadas Y milímetros, diagramas numerados, guía de inicio. OJO: parche.py ya se aplicó sobre armar.py, no volver a correrlo.
-- (2027-01-02) Agustín aprobó la v2 ("perfecto") y pidió una foto arriba del precio: lumora\img\cajas.jpg (ElevenLabs gpt-image-2.5-sunburst, 237 créditos). Al publicar hay que subirla a Recursos de Impultienda y cambiar src="img/cajas.jpg" en pagina.html. Higgsfield estaba sin créditos.
+- La tienda de cartas está viva (Papá Noel; Reyes vence el 06/01): respaldar HTML y confirmar que no haya campañas apuntando.
+- Cambiar subdominio, correo de soporte, píxel, medios de pago por país. No activar el sello de 7 días (la página promete 30).
