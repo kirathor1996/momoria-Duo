@@ -25,4 +25,4 @@ Ruta del proyecto: C:\Users\AGUSTIN\AppData\Roaming\Duo\entornos\general
 - abuela-rosa-facebook.md — Abuela Rosa: página de Facebook (ids, qué tiene puesto y cómo manejarla) (2026-12-30)
 - abuela-rosa-pixel-cuenta.md — Abuela Rosa: campaña ABO Argentina VIGENTE en la cuenta La Cocina De Alba (LANZADA el 31/12/2026 9:11), los dos píxeles de la tienda, y la de Testeo USD 2 de reserva, trabada por el teléfono (2026-12-31)
 - caza-renta-extra-2026-12-31.md — ofertas de renta extra halladas en la Biblioteca (papelería BR, postres en vaso) y lo pendiente (2026-12-31)
-- box-atelier-pagina.md — página de moldes de CARTERAS (modelo bpv.lumora-dp.com, inglés Tier 1): borrador, competidor y qué falta antes de publicar (2027-01-02)
+- box-atelier-pagina.md — página de moldes de CARTERAS (The Bag Atelier), PUBLICADA en cartasnavidenas.impultienda.ar: respaldo, cómo republicar y qué falta (2027-01-02)
