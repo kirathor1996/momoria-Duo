@@ -13,3 +13,7 @@
 ## Antes de publicar
 - La tienda de cartas está EN VIVO con Papá Noel (y upsell Reyes, vence el 06/01): respaldar el HTML y confirmar que no haya campañas apuntando ahí.
 - Cambiar subdominio, correo de soporte (hoy cartasmagicasoficial), píxel nuevo, medios de pago por país. No activar el sello de garantía de 7 días (la página promete 30).
+
+## Versión 2 (2027-01-02, pedido "cambiá el parafraseo y mejorá puntos"; sin aprobar todavía)
+- Textos nuevos + cajas dibujadas por código, muestra de un plano con medidas, comparación, 3 pasos, para quién, 4 bonos con tapa, barra de compra fija en celular. Versión anterior: lumora\armar_v1.py y pagina_v1.html.
+- El producto ahora además tiene que traer: medidas en pulgadas Y milímetros, diagramas numerados, guía de inicio. OJO: parche.py ya se aplicó sobre armar.py, no volver a correrlo.
