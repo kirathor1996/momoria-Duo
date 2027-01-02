@@ -17,3 +17,4 @@
 ## Versión 2 (2027-01-02, pedido "cambiá el parafraseo y mejorá puntos"; sin aprobar todavía)
 - Textos nuevos + cajas dibujadas por código, muestra de un plano con medidas, comparación, 3 pasos, para quién, 4 bonos con tapa, barra de compra fija en celular. Versión anterior: lumora\armar_v1.py y pagina_v1.html.
 - El producto ahora además tiene que traer: medidas en pulgadas Y milímetros, diagramas numerados, guía de inicio. OJO: parche.py ya se aplicó sobre armar.py, no volver a correrlo.
+- (2027-01-02) Agustín aprobó la v2 ("perfecto") y pidió una foto arriba del precio: lumora\img\cajas.jpg (ElevenLabs gpt-image-2.5-sunburst, 237 créditos). Al publicar hay que subirla a Recursos de Impultienda y cambiar src="img/cajas.jpg" en pagina.html. Higgsfield estaba sin créditos.
